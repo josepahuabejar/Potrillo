@@ -1,0 +1,9 @@
+[     478ms] [WARNING] SplitText called before fonts loaded @ http://localhost:8000/js/SplitText.min.js:11
+[    3304ms] ReferenceError: renderChips is not defined
+    at HTMLDocument.<anonymous> (http://localhost:8000/js/app.js:372:15)
+    at Object.set (http://localhost:8000/js/i18n.js:53:16)
+    at HTMLDocument.<anonymous> (http://localhost:8000/js/i18n.js:56:93)
+[    3827ms] ReferenceError: renderChips is not defined
+    at HTMLDocument.<anonymous> (http://localhost:8000/js/app.js:372:15)
+    at Object.set (http://localhost:8000/js/i18n.js:53:16)
+    at HTMLDocument.<anonymous> (http://localhost:8000/js/i18n.js:56:93)

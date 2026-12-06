@@ -363,3 +363,6 @@ button { font: inherit; color: inherit; }
 @media (max-width: 899px) { .lang { margin-left: auto; margin-right: 10px; } }
 @media (max-width: 899px) { .nav__toggle { margin-left: 0; } }
 .lang--sheet { position: absolute; top: 18px; left: var(--pad); margin: 0; color: var(--cream); }
+
+/* visually hidden, still read by screen readers and search engines */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }

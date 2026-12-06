@@ -39,7 +39,7 @@ window.I18N = (() => {
           el.setAttribute(a, es && ES.ui[o[a]] ? ES.ui[o[a]] : o[a]);
         });
       });
-      document.title = es ? ES.msg.title : 'El Potrillo Cocina Mexicana · Burlington, NC';
+      document.title = es ? ES.msg.title : 'El Potrillo Cocina Mexicana | Mexican Restaurant & Bar in Burlington, NC';
       document.querySelectorAll('[data-lang-toggle]').forEach(b => {
         b.textContent = es ? 'EN' : 'ES';
         b.setAttribute('aria-label', es ? 'Switch to English' : 'Cambiar a español');

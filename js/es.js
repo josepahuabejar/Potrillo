@@ -3,6 +3,7 @@
 window.ES = {
  // exact text (or attribute) match: English -> Spanish
  ui: {
+  ' · Mexican restaurant in Burlington, NC': ' · Restaurante mexicano en Burlington, NC', '· Mexican restaurant in Burlington, NC': '· Restaurante mexicano en Burlington, NC',
   'Skip to content': 'Saltar al contenido', 'El Potrillo, back to top': 'El Potrillo, volver arriba', 'Main': 'Principal',
   'Menu': 'Menú', 'Visit': 'Visítanos', 'Call': 'Llamar', 'Order online': 'Ordena en línea', 'Call (336) 350-7021': 'Llamar al (336) 350-7021',
   'Open menu': 'Abrir menú', 'Close menu': 'Cerrar menú', 'Quick actions': 'Acciones rápidas',
@@ -36,7 +37,7 @@ window.ES = {
   empty: t => `Nada en el menú coincide con “${t}”. Prueba camarón, steak, birria o vegetariano.`,
   open: u => `Abierto ahora · hasta ${u}`, closedToday: 'Cerrado hoy · abre el martes a las 11 am', opensToday: 'Abre hoy a las 11 am', closedNow: 'Cerrado ahora · abre mañana a las 11 am',
   intro: 'Los molcajetes llegan a la mesa en su piedra. Los tacos de birria vienen con su caldo, las fajitas aún chisporroteando, el cóctel de camarón frío y brillante con limón. Y los viernes y sábados el bar sirve margaritas hasta la 1:30 de la mañana.',
-  title: 'El Potrillo Cocina Mexicana · Burlington, NC'
+  title: 'El Potrillo Cocina Mexicana | Restaurante mexicano en Burlington, NC'
  },
  plates: [
   { name: 'Molcajete El Potrillo', price: '$25.95', desc: 'Bistec a la parrilla, pollo, chorizo, nopales, jalapeños asados y queso fresco, servido en la piedra con arroz, frijoles y tortillas.', alt: 'Molcajete El Potrillo en un tazón de piedra volcánica con bistec, pollo, camarón, nopales, cilantro y queso fresco' },
